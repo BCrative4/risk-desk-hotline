@@ -6,7 +6,7 @@ Callers say a token symbol and hear a plain language report with a risk score, p
 
 ## Status
 
-Sample mode works offline with no keys. The Twilio trial account is active and the hackathon promo credit request has been submitted. The next step is buying a Twilio number with promo credit only, pointing its voice webhook at the public `/voice` route, and swapping sample data for live market data through environment variables.
+Live. Call +15075411812 and say DCAT for the demo sample, or say BONK for a live pool check. The number was bought with hackathon promo credit only, and its voice webhook points at a deployed Twilio Function, `twilio-function-voice.js` in this repo. Demo symbols answer from sample data so the demo never breaks. Any other symbol is checked against the highest liquidity Solana pool with that exact symbol from live DexScreener data, and the hotline says plainly that a spoken symbol alone cannot prove token identity. Sample mode also works offline with no keys.
 
 ## Try it
 
